@@ -65,15 +65,15 @@ About me, CTF work and blog are on my portfolio.
 <br/><br/>
 
 <a href="mailto:ishaanii.prashant@gmail.com">
-  <img src="https://img.shields.io/badge/Email-9B83D5?style=for-the-badge&logo=gmail&logoColor=161b22" height="44" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-9B83D5?style=for-the-badge&logo=gmail&logoColor=161b22" height="33" alt="Email" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/ishaani-prashant">
-  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=9B83D5" height="44" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=9B83D5" height="33" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
 <a href="https://portfolio.ishaani.tech">
-  <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=9B83D5" height="44" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=9B83D5" height="33" alt="Portfolio" />
 </a>
 
 <br/><br/>
