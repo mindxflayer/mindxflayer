@@ -58,26 +58,14 @@ focus:
 
 ### CONNECT
 
-<div align="center">
+### CONNECT
+
+\<div align="center">
 
 About me, CTF work and blog are on my portfolio.
 
-<br/><br/>
-
-<a href="mailto:ishaanii.prashant@gmail.com">
-  <img src="https://img.shields.io/badge/Email-9B83D5?style=for-the-badge&logo=gmail&logoColor=161b22" height="33" alt="Email" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/ishaani-prashant">
-  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=9B83D5" height="33" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://portfolio.ishaani.tech">
-  <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=9B83D5" height="33" alt="Portfolio" />
-</a>
-
-<br/><br/>
+\<p> \<a href="mailto\:ishaanii.prashant\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-9B83D5?style=for-the-badge&logo=gmail&logoColor=161b22](https://img.shields.io/badge/EMAIL-9B83D5?style=for-the-badge\&logo=gmail\&logoColor=161b22)" alt="Email" /> \</a> \&nbsp; \<a href="[https://www.linkedin.com/in/ishaani-prashant](https://www.linkedin.com/in/ishaani-prashant)"> \<img src="[https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=9B83D5](https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge\&logo=linkedin\&logoColor=9B83D5)" alt="LinkedIn" /> \</a> \&nbsp; \<a href="[https://portfolio.ishaani.tech](https://portfolio.ishaani.tech)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=googlechrome&logoColor=9B83D5](https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge\&logo=googlechrome\&logoColor=9B83D5)" alt="Portfolio" /> \</a> \</p>
 
 *Stay curious. Keep building.*
 
-</div>
+\</div>
