@@ -58,8 +58,6 @@ focus:
 
 ### CONNECT
 
-### CONNECT
-
 \<div align="center">
 
 About me, CTF work and blog are on my portfolio.
@@ -69,3 +67,4 @@ About me, CTF work and blog are on my portfolio.
 *Stay curious. Keep building.*
 
 \</div>
+
