@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=36&duration=2500&pause=900&color=660033&center=true&vCenter=true&width=750&height=65&lines=Hi%2C+I'm+Ishaani.;AI%2FML+Security+Researcher.;Breaking+LLMs.+Building+Defenses.;AI+Security+%7C+AppSec+%7C+Bug+Bounty." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=36&duration=2500&pause=900&color=7A164A&center=true&vCenter=true&width=750&height=65&lines=Hi%2C+I'm+Ishaani.;AI%2FML+Security+Researcher.;Breaking+LLMs.+Building+Defenses.;AI+Security+%7C+AppSec+%7C+Bug+Bounty." alt="Typing SVG" />
 
 ### AI/ML Security Researcher
 
@@ -9,11 +9,11 @@
 
 <br/>
 
-<a href="https://www.iitm.ac.in/">
+<a href="https://www.iitm.ac.in/" style="text-decoration:none;">
 <img src="https://img.shields.io/badge/IIT_Madras-Security_Research_Intern-161b22?style=for-the-badge&labelColor=24202F&color=660033" height="44" alt="IIT Madras - Security Research Intern" />
 </a>
 &nbsp;&nbsp;
-<a href="https://owasp.org/">
+<a href="https://owasp.org/" style="text-decoration:none;">
 <img src="https://img.shields.io/badge/OWASP_VIT_Bhopal-Vice_President-161b22?style=for-the-badge&labelColor=24202F&color=660033" height="44" alt="OWASP VIT Bhopal - Vice President" />
 </a>
 
@@ -64,15 +64,15 @@ focus:
 About me, CTF work and blog are on my portfolio.
 
 <p>
-<a href="mailto:ishaanii.prashant@gmail.com">
+<a href="mailto:ishaanii.prashant@gmail.com" style="text-decoration:none;">
 <img src="https://img.shields.io/badge/EMAIL-660033?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/ishaani-prashant">
+<a href="https://www.linkedin.com/in/ishaani-prashant" style="text-decoration:none;">
 <img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=660033" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="https://portfolio.ishaani.tech">
+<a href="https://portfolio.ishaani.tech" style="text-decoration:none;">
 <img src="https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=googlechrome&logoColor=660033" alt="Portfolio" />
 </a>
 </p>
