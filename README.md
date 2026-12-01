@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=36&duration=2500&pause=900&color=7A164A&center=true&vCenter=true&width=750&height=65&lines=Hi%2C+I'm+Ishaani.;AI%2FML+Security+Researcher.;Breaking+LLMs.+Building+Defenses.;AI+Security+%7C+AppSec+%7C+Bug+Bounty." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=36&duration=2500&pause=900&color=7A164A&center=true&vCenter=true&width=750&height=65&lines=Hi%2C+I'm+Ishaani.;AI%2FML+Security+Researcher.;Breaking+LLMs.;AI+Security+%7C+AppSec+%7C+Bug+Bounty." alt="Typing SVG" />
 
 ### AI/ML Security Researcher
 
