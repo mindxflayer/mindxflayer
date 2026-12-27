@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2200&pause=800&color=FFFFFF&center=false&vCenter=true&width=650&height=40&lines=hey;I+am+Ishaani;AI+Security+Researcher;breaking+LLMs." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2200&pause=500&color=FFFFFF&center=false&vCenter=true&width=650&height=40&lines=hey;I+am+Ishaani;AI+Security+Researcher;breaking+LLMs." alt="Typing SVG" />
 
 > currently:
 
