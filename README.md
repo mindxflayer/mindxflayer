@@ -2,8 +2,11 @@
 
 > currently:
 
-- Security Research Intern @ IIT Madras
 - Vice President @ OWASP VIT Bhopal
+
+> previously:
+
+- Security Research Intern @ IIT Madras
 
 > about me:
 
